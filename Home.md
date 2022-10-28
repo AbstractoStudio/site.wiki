@@ -1,1 +1,1 @@
-- [Image Gallery](/image-gallery)
+- [Image Gallery](https://github.com/AbstractoStudio/site/wiki/Image-Gallery)
