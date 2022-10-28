@@ -1,1 +1,1 @@
-- Image Gallery
+- [Image Gallery](/image-gallery)
